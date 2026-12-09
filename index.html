@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>阮紅絨 | My Little World</title>
+<style>
+:root{--cream:#fff8ef;--paper:#fffdf8;--peach:#f4d8bd;--brown:#795b48;--muted:#a17e67;--sage:#dce4cf;--pink:#f4d6d0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Georgia,"Noto Serif TC","Microsoft JhengHei",serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#d8b99b .8px,transparent .8px);background-size:18px 18px;z-index:-1}
+header{position:sticky;top:0;z-index:5;background:#fff8eff0;backdrop-filter:blur(12px);border-bottom:1px dashed #e9c9aa}
+nav{max-width:1150px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:1.3rem;font-style:italic;color:#a87859}nav a{color:var(--brown);text-decoration:none;margin:0 8px;font-size:.92rem}nav a:hover{color:#c78f70}
+.lang{border:1px solid #e8c9aa;background:#fffaf3;border-radius:30px;padding:8px 12px;color:var(--brown)}
+main{max-width:1150px;margin:auto;padding:28px 22px 60px}
+.hero{display:grid;grid-template-columns: .95fr 1.2fr .85fr;gap:22px;align-items:center;padding:26px 0 34px}
+.photo-frame{background:white;padding:12px 12px 34px;box-shadow:0 9px 24px #9d78521c;transform:rotate(-3deg);border:1px solid #ead8c5;border-radius:5px;position:relative}
+.photo-frame img{width:100%;height:330px;object-fit:cover;display:block;background:linear-gradient(135deg,#e7e1d1,#f4d9cc)}
+.photo-frame .hint{text-align:center;padding-top:10px;font-style:italic;color:#a17e67}
+h1{font-size:clamp(2.7rem,6vw,5.4rem);line-height:1.08;margin:0;color:#8a634c;font-weight:500;letter-spacing:.05em}
+.swoosh{color:#d9a77f;font-size:2rem;margin:0 0 12px}.eyebrow{letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;color:#b28b6c}
+.intro{font-size:1.08rem;line-height:1.9}.facts{background:#fffaf3;border:1px solid #f0ddc8;border-radius:28px;padding:22px;line-height:1.9;box-shadow:0 8px 24px #a77c5010}
+.facts div{padding:6px 0;border-bottom:1px dashed #ead9c7}.facts div:last-child{border:0}
+.quote{background:#f8e9d8;padding:22px;border-radius:18px;transform:rotate(2deg);font-style:italic;text-align:center;line-height:1.8}
+.section-nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0 22px}
+.pill{padding:10px 17px;border:1px solid #efd7bf;border-radius:30px;background:#fffaf3;color:var(--brown);text-decoration:none}
+.grid{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:16px}
+.card{background:var(--paper);border:1px solid #f0dfce;border-radius:24px;padding:22px;box-shadow:0 8px 22px #9d78520c}
+.card h2{font-size:1.35rem;font-weight:500;margin:0 0 14px;color:#8b684f}.card p{line-height:1.8;margin:8px 0}
+.personality{background:linear-gradient(145deg,#fffdf8,#f9eee4)}
+.tag{display:inline-block;background:#f7e6d8;border-radius:30px;padding:7px 12px;margin:5px 4px 0 0;font-size:.9rem}
+.gallery{grid-column:3;grid-row:1 / span 2}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.upload-card{background:#f8efe4;border-radius:14px;padding:8px;min-width:0}
+.upload-card img{width:100%;height:145px;object-fit:cover;border-radius:9px;display:block;background:linear-gradient(140deg,#e9e0d1,#f4d6cf)}
+.upload-card label{display:block;text-align:center;font-size:.8rem;padding:8px 2px;cursor:pointer}
+.upload-card input{display:none}
+.hobbies{grid-column:1 / span 2;display:flex;gap:12px;flex-wrap:wrap}
+.hobby{flex:1;min-width:125px;text-align:center;background:#f9efe3;border-radius:18px;padding:18px 10px;font-size:1rem}
+.hobby b{display:block;font-size:1.8rem;margin-bottom:7px}
+footer{text-align:center;padding:32px 12px;color:#a17e67;line-height:1.9}
+.small{font-size:.86rem;color:#a17e67}
+@media(max-width:850px){.hero{grid-template-columns:1fr 1fr}.quote{grid-column:1/-1}.grid{grid-template-columns:1fr 1fr}.gallery{grid-column:1/-1;grid-row:auto}.hobbies{grid-column:1/-1}}
+@media(max-width:560px){nav{justify-content:center}nav .links{width:100%;text-align:center}.hero{grid-template-columns:1fr}.photo-frame{max-width:330px;margin:0 auto}.facts{order:3}.grid{grid-template-columns:1fr}.gallery,.hobbies{grid-column:auto}.intro{text-align:center}}
+</style>
+</head>
+<body>
+<header><nav><div class="brand">♡ My Little World</div><div class="links"><a href="#home">首頁 Home</a><a href="#about">關於我 About</a><a href="#gallery">相簿 Gallery</a><a href="#interests">興趣 Interests</a></div><select class="lang" aria-label="Language"><option>繁體中文 + English</option><option>繁體中文</option><option>English</option></select></nav></header>
+<main>
+<section class="hero" id="home">
+  <div class="photo-frame"><img id="portrait" alt="Your portrait placeholder"><div class="hint">Your photo goes here ♡</div><label class="small" style="display:block;text-align:center;cursor:pointer">＋ 上傳個人照片<input type="file" accept="image/*" onchange="showImage(this,'portrait')" style="display:none"></label></div>
+  <div class="intro"><div class="eyebrow">Welcome to my little world ✿</div><h1>阮紅絨 <span style="color:#d6a47d">♡</span></h1><p style="font-style:italic;color:#a17e67">Hello, I'm Hong Nhung!</p><p>一個熱愛生活、喜歡用照片收藏日常的小女孩 ♡</p><p class="small">A little space to share my life, my personality and the things I love.</p><div class="swoosh">﹏﹏﹏ ✿</div></div>
+  <aside class="facts"><div>♙　年齡 Age<br><b>　21</b></div><div>⌖　來自 From<br><b>　越南 Vietnam</b></div><div>♡　個性 Personality<br><b>　Friendly, cheerful,<br>　a little shy</b></div><div>♫　興趣 Hobbies<br><b>　Listening to music,<br>　taking photos</b></div></aside>
+  <div class="quote">“Enjoy the little things in life.”<br><span>珍惜生活中的每一個小美好 ♡</span><div style="font-size:2rem">🌷 🧸 📷</div></div>
+</section>
+<div class="section-nav"><a class="pill" href="#about">♡ 關於我 About Me</a><a class="pill" href="#personality">✿ 我的個性 Personality</a><a class="pill" href="#gallery">📷 我的相簿 Gallery</a><a class="pill" href="#interests">♫ 我的興趣 Interests</a></div>
+<section class="grid">
+  <article class="card" id="about"><h2>✿ 關於我 About Me</h2><p>大家好！我是阮紅絨，今年 21 歲，來自越南。很高興透過這個小小的網站與大家分享我的生活！</p><p>Hi! I'm Hong Nhung. I'm 21 years old and I'm from Vietnam. I'm happy to share a little piece of my life with you!</p><p class="small">A little introduction, a lot of memories.</p></article>
+  <article class="card personality" id="personality"><h2>🎀 我的個性 My Personality</h2><p>我是一個友善、開朗，但有時有點害羞的人。</p><p class="small">I'm friendly and cheerful, but sometimes a little shy.</p><span class="tag">♡ Friendly 友善</span><span class="tag">☀ Cheerful 開朗</span><span class="tag">🌷 A little shy 有點害羞</span></article>
+  <article class="card gallery" id="gallery"><h2>🌼 我的相簿 My Gallery</h2><p class="small">Choose a photo below to personalize your gallery. 選擇照片，收藏生活中的小美好。</p><div class="photos">
+    <div class="upload-card"><img id="gallery1" alt="Gallery photo one"><label>☁️ Sky &amp; days<br>點擊上傳照片<input type="file" accept="image/*" onchange="showImage(this,'gallery1')"></label></div>
+    <div class="upload-card"><img id="gallery2" alt="Gallery photo two"><label>🌼 Little moments<br>點擊上傳照片<input type="file" accept="image/*" onchange="showImage(this,'gallery2')"></label></div>
+    <div class="upload-card"><img id="gallery3" alt="Gallery photo three"><label>🌅 Beautiful views<br>點擊上傳照片<input type="file" accept="image/*" onchange="showImage(this,'gallery3')"></label></div>
+    <div class="upload-card"><img id="gallery4" alt="Gallery photo four"><label>♡ Favorite memories<br>點擊上傳照片<input type="file" accept="image/*" onchange="showImage(this,'gallery4')"></label></div>
+  </div></article>
+  <article class="card hobbies" id="interests"><div style="width:100%"><h2>♡ 我的興趣 Things I Love</h2></div><div class="hobby"><b>🎧</b>Listening to music<br><span class="small">聽音樂</span></div><div class="hobby"><b>📷</b>Taking photos<br><span class="small">拍照</span></div><div class="hobby"><b>🌷</b>Little beautiful things<br><span class="small">生活中的小美好</span></div></article>
+</section>
+<footer>謝謝你的到訪！♡<br><i>Thank you for visiting!</i><br><span class="small">Made with love · 阮紅絨 · 2026</span></footer>
+</main>
+<script>
+function showImage(input,id){const f=input.files&&input.files[0];if(!f)return;const url=URL.createObjectURL(f);document.getElementById(id).src=url;}
+</script>
+</body></html>
